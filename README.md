@@ -31,6 +31,21 @@ Make a fork of this repository (or clone it).
 
 ## 1. Scripting
 
+### Running the script
+
+Requirements: Python 3.6+, no external dependencies.
+
+```bash
+# run against any of the test plans
+python3 scripting/script.py scripting/tfplan-1.json
+python3 scripting/script.py scripting/tfplan-2.json
+python3 scripting/script.py scripting/tfplan-3.json
+```
+
+Exit code 0 means the plan is safe to apply. Exit code 1 means it was blocked — the script prints which resource and why.
+
+---
+
 write a script that will take `tfplan.json` file ( A terraform plan file converted to json) and parse it and then determine whether the apply should proceed or not based on the following:
 
 - The plan must only contain `create` or `modify` steps

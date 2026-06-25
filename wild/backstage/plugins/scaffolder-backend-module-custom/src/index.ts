@@ -1,0 +1,1 @@
+export { scaffolderModuleCustomActions } from './module';
